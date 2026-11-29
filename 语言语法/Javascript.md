@@ -194,6 +194,7 @@ let num
 console.log(num)
 //false undefined
 ```
+**Null**
 
 ### 6.3 引用数据类型
 

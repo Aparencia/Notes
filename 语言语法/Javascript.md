@@ -203,7 +203,7 @@ console.log(num)
 
 `object`（对象）。数组、函数、日期本质上都是对象；函数比较特殊，`typeof` 会返回 `'function'`。对象后面单独记。
 
-### 6.4 检查类型
+### 6.4 检测数据类型
 
 ```js
 typeof 1          // 'number'

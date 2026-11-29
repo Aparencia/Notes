@@ -196,6 +196,9 @@ console.log(num)
 ```
 **Null**
 
+- 表示空值
+- 与 `undefined` 的差别
+
 ### 6.3 引用数据类型
 
 `object`（对象）。数组、函数、日期本质上都是对象；函数比较特殊，`typeof` 会返回 `'function'`。对象后面单独记。

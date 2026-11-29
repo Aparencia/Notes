@@ -197,7 +197,7 @@ console.log(num)
 **Null**
 
 - 表示空值
-- 与 `undefined` 的差别
+- 与 `undefined` 的差别是：`null` 表示赋值了，但值为空；`undefined` 表示，没有赋值。
 
 ### 6.3 引用数据类型
 

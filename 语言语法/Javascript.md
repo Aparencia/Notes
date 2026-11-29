@@ -188,6 +188,7 @@ console.log(1 + 2)            // 3（相加）
 
 **undefined**
 
+- 只声明了变量，没有赋值的情况下，变量的默认值为 undefined 。
 ```js
 let num
 console.log(num)

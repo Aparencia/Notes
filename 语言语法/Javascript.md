@@ -184,6 +184,9 @@ console.log(1 + 2)            // 3（相加）
 **boolean**
 
 - 布尔型字面量：true false
+
+**undefined**
+
 - 
 ### 6.3 引用数据类型
 

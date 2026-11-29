@@ -183,6 +183,7 @@ console.log(1 + 2)            // 3（相加）
 
 **boolean**
 
+- 表示真或假时计算机中对应的数据类型，固定两个值 true 真 false 假。
 - 布尔型字面量：true false
 
 **undefined**

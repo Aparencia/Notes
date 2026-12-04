@@ -24,8 +24,7 @@
 
 如果你要参与一个已有的项目，首先需要将远程仓库克隆到本地：
 
-git clone https://github.com/username/repo.git
-cd repo
+git clone $https://github.com/username/example.git$
 
 ### 2、创建新分支
 
@@ -42,7 +41,7 @@ git checkout -b new-feature
 将修改过的文件添加到暂存区，以便进行下一步的提交操作：
 
 git add filename
-# 或者添加所有修改的文件
+或者添加所有修改的文件
 git add .
 
 ### 5、提交更改

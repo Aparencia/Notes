@@ -55,7 +55,7 @@ git commit -m "Add new feature"
 在推送本地更改之前，最好从远程仓库拉取最新的更改，以避免冲突：
 
 git pull origin main
-# 或者如果在新的分支上工作
+或者如果在新的分支上工作
 git pull origin new-feature
 
 ### 7、推送更改
